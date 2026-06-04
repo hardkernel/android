@@ -46,6 +46,7 @@
   <project path="packages/apps/Settings" name="android_packages_apps_Settings" remote="origin" />
   <project path="packages/apps/Updater" name="android_packages_apps_odroid_updater" remote="origin" />
   <project path="packages/modules/Bluetooth" name="android_packages_modules_Bluetooth" remote="origin" groups="pdk" />
+  <project path="packages/providers/MediaProvider" name="android_packages_providers_MediaProvider" remote="origin" groups="pdk-cw-fs,pdk-fs"/>
   <project path="system/core" name="android_system_core" remote="origin" />
   <project path="system/vold" name="android_system_vold" remote="origin" />
   <project path="u-boot" name="u-boot" remote="hardkernel" revision="refs/heads/odroidm1-v2017.09" />

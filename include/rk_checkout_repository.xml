@@ -17,7 +17,6 @@
     <project name="android_packages_modules_Connectivity" path="packages/modules/Connectivity" remote="rk_aosp" revision="refs/tags/android-13.0-mid-rkr6" groups="pdk-cw-fs,pdk-fs"/>
     <project name="android_external_wpa_supplicant_8" path="external/wpa_supplicant_8" remote="rk_aosp" revision="refs/tags/android-13.0-mid-rkr6" groups="pdk"/>
     <project name="android_packages_apps_TV" path="packages/apps/TV" remote="rk_aosp" revision="refs/tags/android-13.0-mid-rkr6" groups="pdk"/>
-    <project name="android_packages_providers_MediaProvider" path="packages/providers/MediaProvider" remote="rk_aosp" revision="refs/tags/android-13.0-mid-rkr6" groups="pdk-cw-fs,pdk-fs"/>
     <project name="android_packages_apps_Gallery2" path="packages/apps/Gallery2" remote="rk_aosp" revision="refs/tags/android-13.0-mid-rkr6" groups="pdk-fs"/>
     <project name="android_packages_apps_Music" path="packages/apps/Music" remote="rk_aosp" revision="refs/tags/android-13.0-mid-rkr6" groups="pdk-fs"/>
     <project name="android_packages_apps_Calendar" path="packages/apps/Calendar" remote="rk_aosp" revision="refs/tags/android-13.0-mid-rkr6" groups="pdk-fs" />
