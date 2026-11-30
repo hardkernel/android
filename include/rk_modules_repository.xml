@@ -31,7 +31,7 @@
   <project path="rkst" name="android_rkst" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/>
   <project path="vendor/rockchip/hardware" name="android_vendor_rockchip_hardware" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/>
   <project path="vendor/rockchip/hardware/interfaces/rockit" name="android_vendor_rockchip_hardware_interfaces_rockit" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/>
-  <project path="vendor/rockchip/hardware/interfaces/codec2" name="android_vendor_rockchip_hardware_interfaces_codec2" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/>
+  <project path="vendor/rockchip/hardware/interfaces/codec2" name="android_vendor_rockchip_hardware_interfaces_codec2" remote="rk" revision="refs/heads/rk35_13.0.0_master"/>
   <project path="vendor/rockchip/hardware/interfaces/rksoundsetting" name="android_vendor_rockchip_hardware_interfaces_rksoundsetting" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/>
   <project path="vendor/rockchip/hardware/interfaces/outputmanager" name="android_vendor_rockchip_hardware_interfaces_outputmanager" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/>
   <project path="vendor/rockchip/hardware/interfaces/neuralnetworks" name="android_vendor_rockchip_hardware_interfaces_neuralnetworks" remote="rk" revision="refs/tags/android-13.0-mid-rkr6"/>
